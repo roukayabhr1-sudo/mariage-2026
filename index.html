@@ -1,0 +1,82 @@
+<!DOCTYPE html
+<html>
+    <head> 
+        <style>
+            body{
+background-image:url("https://images.unsplash.com/photo-1519225421980-715cb0215aed");
+background-color: rgba(255,255,255,0.8);
+background-size:cover;
+background-position:center;
+text-align:center;
+font-family:Arial;
+    padding-top:120px;
+heingt:100vh;}
+h1{text-shadow:2px 2px 5px white;
+    color:#b68d40;
+    font-size:50px;
+margin-bottom:10px;
+letter-spacing:2px}
+    h2{color:#666;
+    font-size:30px;
+font-weight:normal;
+margin-top:0;}
+p{color:#444;
+    font-size:28px;}
+button{background:#b68d40;
+color:white;
+border:none;
+padding:15px 35px;
+font-size:20px;
+border-radius:12px;
+cursor:pointer; 
+transition:0.3s;
+box-shadow:0 4px  10px rgba(0,0,0,0.2);}
+buton:hover{transform:scale(1.1);
+background:#b89b00;}
+.info{font-size:20px;
+    color:#666;}
+    .line{width:150px;
+        border:1px solid #b68d40;
+        margin:20px auto;}
+        .card{background:rgba(255,255,255,0.85);
+        width:700px;
+        margin:50px auto;
+        padding: 40px;
+        border-radius:20px;
+        box-shadow:0 8px 25px rgba(0,0,0,0.2);}
+        .heart{display:inline-block;
+animation:pulse 1s infinite;}
+@keyframes pulse{
+    0%{transform:scale(1);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}}
+</style>
+<title>wedding invitation </title>
+      </head>
+       <body>
+        <div class="card">
+        <h1>MOHAMED ALI <span class="heart">❤️</span> ROUKAYA </h1>
+        <h2>notre mariage</h2>
+        <hr class="line">
+        <p>retenez cette date </p>
+        <p class="info">26 JUIN 2026</p>
+        <p id="compte"></p>
+        <p class="info">telemcen,algeria</p>
+        <p class="info">Avec joie, nous vous invitons à célébrer notre union</p>
+        <p class="info"> Nous serions honorés de votre presence.</p>
+       <span class="heart">❤️</span>
+        <button onclick="alert('Merci pour votre confirmation! Nous avons hate de vous voir.')">je confirme ma presence </button>
+        <script>let mariage = new Date("2026-06-26");
+setInterval(function(){
+let aujourdhui = new Date();
+let difference = mariage - aujourdhui;
+let jours = Math.floor(difference / (1000*60*60*24));
+document.getElementById("compte").innerHTML =
+"⏳ " + jours + " jours restants";},1000);</script>
+    </div>
+        </body>
+        </html>
+
+
+
+    
